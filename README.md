@@ -31,7 +31,7 @@ Desenvolvemos um sistema capaz de monitorar a temperatura em tempo real, auxilia
 
 ### Protótipo apresentado à cliente
 
-<img src="imagens/monitoramento-estufa.webp" width="600">
+<img src="imagens/monitoramento-estufa.jpeg" width="600">
 
 ### Código-fonte
 
@@ -63,7 +63,7 @@ O funcionamento consiste no acionamento de um botão que ativa um servomotor, re
 
 ### Protótipo apresentado à cliente
 
-<img src="imagens/dispensador-padaria.webp" width="450">
+<img src="imagens/dispensador-padaria.jpeg" width="450">
 
 ### Código-fonte
 
@@ -107,8 +107,8 @@ Durante a apresentação, demonstramos o funcionamento dos protótipos, explicam
 
 ### Registros da apresentação
 
-<img src="imagens/feira-universitaria.jpg" width="48%">
-<img src="imagens/equipe.jpg" width="48%">
+<img src="imagens/feira-universitaria.jpeg" width="48%">
+<img src="imagens/equipe.jpeg" width="48%">
 
 ### Vídeo da apresentação
 
