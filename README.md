@@ -63,7 +63,7 @@ O funcionamento consiste no acionamento de um botão que ativa um servomotor, re
 
 ### Protótipo apresentado à cliente
 
-<img src="imagens/dispensador-padaria.jpeg" width="450">
+<img src="imagens/dispensador-feira.jpeg" width="450">
 
 ### Código-fonte
 
@@ -97,7 +97,7 @@ Também foram realizados ajustes no hardware e no software para solucionar dific
 ### Registros do desenvolvimento
 
 <img src="imagens/montagem-estufa.jpg" width="48%">
-<img src="imagens/montagem-dispensador.jpg" width="48%">
+<img src="imagens/montagem-dispensador-padaria.jpg" width="48%">
 
 ## Apresentação na feira universitária
 
