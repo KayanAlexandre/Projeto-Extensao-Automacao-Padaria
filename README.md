@@ -96,7 +96,7 @@ Também foram realizados ajustes no hardware e no software para solucionar dific
 
 ### Registros do desenvolvimento
 
-<img src="imagens/montagem-projeto.jpg" width="48%">
+<img src="imagens/montagem-projeto.jpeg" width="48%">
 
 
 ## Apresentação na feira universitária
